@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 124" width="410" height="124" fill="none" shape-rendering="crispEdges">
+  <rect x="0" y="0" width="410" height="124" fill="#eff6ff"/>
+  <rect x="1" y="1" width="408" height="122" stroke="#93c5fd" stroke-width="2"/>
+  <rect x="16" y="18" width="44" height="44" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <g transform="translate(24, 26) scale(2)">
+    <rect x="5" y="1" width="4" height="2" fill="#0284c7"/><rect x="2" y="3" width="10" height="5" fill="#1d4ed8"/><rect x="3" y="8" width="8" height="3" fill="#0284c7"/><rect x="5" y="11" width="4" height="2" fill="#38bdf8"/><rect x="6" y="5" width="2" height="3" fill="#ffffff"/>
+  </g>
+  <text x="74" y="34" fill="#1d4ed8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="700">tarsier-sso</text>
+  <text x="74" y="54" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Zero-Trust OAuth 2.1 &amp; OIDC Single</text>
+  <text x="74" y="70" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Sign-On package for Laravel.</text>
+  <text x="74" y="102" fill="#0284c7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600">★ 1</text>
+  <rect x="346" y="93" width="8" height="8" fill="#2563eb"/>
+  <text x="360" y="101" fill="#0f172a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">PHP</text>
+</svg>

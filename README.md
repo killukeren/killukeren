@@ -30,14 +30,26 @@ const killukeren: Developer = {
 
 <p>
   <a href="https://github.com/killukeren/Hosti">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=killukeren&repo=Hosti&bg_color=071426&title_color=38bdf8&icon_color=60a5fa&text_color=dbeafe&border_color=1e3a8a&border_radius=0" width="49%" alt="Hosti" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-hosti-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-hosti-light.svg">
+      <img src="./assets/repo-hosti-dark.svg" width="49%" alt="Hosti" />
+    </picture>
   </a>
   <a href="https://github.com/killukeren/tarsier-sso">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=killukeren&repo=tarsier-sso&bg_color=071426&title_color=38bdf8&icon_color=60a5fa&text_color=dbeafe&border_color=1e3a8a&border_radius=0" width="49%" alt="tarsier-sso" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-tarsier-sso-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-tarsier-sso-light.svg">
+      <img src="./assets/repo-tarsier-sso-dark.svg" width="49%" alt="tarsier-sso" />
+    </picture>
   </a>
   <br/>
   <a href="https://github.com/killukeren/tarsier-client-laravel">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=killukeren&repo=tarsier-client-laravel&bg_color=071426&title_color=38bdf8&icon_color=60a5fa&text_color=dbeafe&border_color=1e3a8a&border_radius=0" width="49%" alt="tarsier-client-laravel" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-tarsier-client-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-tarsier-client-light.svg">
+      <img src="./assets/repo-tarsier-client-dark.svg" width="49%" alt="tarsier-client-laravel" />
+    </picture>
   </a>
 </p>
 
@@ -62,4 +74,4 @@ const killukeren: Developer = {
 ### ◆ Server / Contact
 
 - GitHub: [@killukeren](https://github.com/killukeren)
-- LinkedIn / X / Email: *(tambahkan link aktif atau hapus baris ini)*
+- LinkedIn: [Faiz Ahmad Habibi](https://www.linkedin.com/in/faiz-ahmad-habibi-62a7182a8/)
