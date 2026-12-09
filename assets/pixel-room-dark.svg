@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" fill="none" shape-rendering="crispEdges">
+  <defs>
+    <clipPath id="monitor-clip">
+      <rect x="274" y="106" width="148" height="72"/>
+    </clipPath>
+    <clipPath id="type-l1"><rect x="282" y="110" width="0" height="10"><animate attributeName="width" values="0;132;132;0" keyTimes="0;0.18;0.92;1" dur="5.5s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-l2"><rect x="282" y="121" width="0" height="10"><animate attributeName="width" values="0;0;132;132;0" keyTimes="0;0.18;0.36;0.92;1" dur="5.5s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-l3"><rect x="282" y="132" width="0" height="10"><animate attributeName="width" values="0;0;132;132;0" keyTimes="0;0.36;0.54;0.92;1" dur="5.5s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-l4"><rect x="282" y="143" width="0" height="10"><animate attributeName="width" values="0;0;132;132;0" keyTimes="0;0.54;0.72;0.92;1" dur="5.5s" repeatCount="indefinite"/></rect></clipPath>
+    <clipPath id="type-l5"><rect x="282" y="154" width="0" height="10"><animate attributeName="width" values="0;0;132;132;0" keyTimes="0;0.72;0.86;0.92;1" dur="5.5s" repeatCount="indefinite"/></rect></clipPath>
+    <path id="px-name" d="M0,0h5v1h-5zM0,1h1v1h-1zM0,2h1v1h-1zM0,3h4v1h-4zM0,4h1v1h-1zM0,5h1v1h-1zM0,6h1v1h-1zM7,0h3v1h-3zM6,1h1v1h-1zM10,1h1v1h-1zM6,2h1v1h-1zM10,2h1v1h-1zM6,3h5v1h-5zM6,4h1v1h-1zM10,4h1v1h-1zM6,5h1v1h-1zM10,5h1v1h-1zM6,6h1v1h-1zM10,6h1v1h-1zM12,0h3v1h-3zM13,1h1v1h-1zM13,2h1v1h-1zM13,3h1v1h-1zM13,4h1v1h-1zM13,5h1v1h-1zM12,6h3v1h-3zM16,0h5v1h-5zM20,1h1v1h-1zM19,2h1v1h-1zM18,3h1v1h-1zM17,4h1v1h-1zM16,5h1v1h-1zM16,6h5v1h-5zM27,0h3v1h-3zM26,1h1v1h-1zM30,1h1v1h-1zM26,2h1v1h-1zM30,2h1v1h-1zM26,3h5v1h-5zM26,4h1v1h-1zM30,4h1v1h-1zM26,5h1v1h-1zM30,5h1v1h-1zM26,6h1v1h-1zM30,6h1v1h-1zM32,0h1v1h-1zM36,0h1v1h-1zM32,1h1v1h-1zM36,1h1v1h-1zM32,2h1v1h-1zM36,2h1v1h-1zM32,3h5v1h-5zM32,4h1v1h-1zM36,4h1v1h-1zM32,5h1v1h-1zM36,5h1v1h-1zM32,6h1v1h-1zM36,6h1v1h-1zM38,0h1v1h-1zM42,0h1v1h-1zM38,1h2v1h-2zM41,1h2v1h-2zM38,2h1v1h-1zM40,2h1v1h-1zM42,2h1v1h-1zM38,3h1v1h-1zM40,3h1v1h-1zM42,3h1v1h-1zM38,4h1v1h-1zM42,4h1v1h-1zM38,5h1v1h-1zM42,5h1v1h-1zM38,6h1v1h-1zM42,6h1v1h-1zM45,0h3v1h-3zM44,1h1v1h-1zM48,1h1v1h-1zM44,2h1v1h-1zM48,2h1v1h-1zM44,3h5v1h-5zM44,4h1v1h-1zM48,4h1v1h-1zM44,5h1v1h-1zM48,5h1v1h-1zM44,6h1v1h-1zM48,6h1v1h-1zM50,0h4v1h-4zM50,1h1v1h-1zM54,1h1v1h-1zM50,2h1v1h-1zM54,2h1v1h-1zM50,3h1v1h-1zM54,3h1v1h-1zM50,4h1v1h-1zM54,4h1v1h-1zM50,5h1v1h-1zM54,5h1v1h-1zM50,6h4v1h-4zM60,0h1v1h-1zM64,0h1v1h-1zM60,1h1v1h-1zM64,1h1v1h-1zM60,2h1v1h-1zM64,2h1v1h-1zM60,3h5v1h-5zM60,4h1v1h-1zM64,4h1v1h-1zM60,5h1v1h-1zM64,5h1v1h-1zM60,6h1v1h-1zM64,6h1v1h-1zM67,0h3v1h-3zM66,1h1v1h-1zM70,1h1v1h-1zM66,2h1v1h-1zM70,2h1v1h-1zM66,3h5v1h-5zM66,4h1v1h-1zM70,4h1v1h-1zM66,5h1v1h-1zM70,5h1v1h-1zM66,6h1v1h-1zM70,6h1v1h-1zM72,0h4v1h-4zM72,1h1v1h-1zM76,1h1v1h-1zM72,2h1v1h-1zM76,2h1v1h-1zM72,3h4v1h-4zM72,4h1v1h-1zM76,4h1v1h-1zM72,5h1v1h-1zM76,5h1v1h-1zM72,6h4v1h-4zM78,0h3v1h-3zM79,1h1v1h-1zM79,2h1v1h-1zM79,3h1v1h-1zM79,4h1v1h-1zM79,5h1v1h-1zM78,6h3v1h-3zM82,0h4v1h-4zM82,1h1v1h-1zM86,1h1v1h-1zM82,2h1v1h-1zM86,2h1v1h-1zM82,3h4v1h-4zM82,4h1v1h-1zM86,4h1v1h-1zM82,5h1v1h-1zM86,5h1v1h-1zM82,6h4v1h-4zM88,0h3v1h-3zM89,1h1v1h-1zM89,2h1v1h-1zM89,3h1v1h-1zM89,4h1v1h-1zM89,5h1v1h-1zM88,6h3v1h-3z"/>
+    <path id="px-lvl" d="M0,0h1v1h-1zM0,1h1v1h-1zM0,2h1v1h-1zM0,3h1v1h-1zM0,4h1v1h-1zM0,5h1v1h-1zM0,6h5v1h-5zM6,0h1v1h-1zM10,0h1v1h-1zM6,1h1v1h-1zM10,1h1v1h-1zM6,2h1v1h-1zM10,2h1v1h-1zM6,3h1v1h-1zM10,3h1v1h-1zM6,4h1v1h-1zM10,4h1v1h-1zM7,5h1v1h-1zM9,5h1v1h-1zM8,6h1v1h-1zM12,0h1v1h-1zM12,1h1v1h-1zM12,2h1v1h-1zM12,3h1v1h-1zM12,4h1v1h-1zM12,5h1v1h-1zM12,6h5v1h-5zM23,0h3v1h-3zM22,1h1v1h-1zM26,1h1v1h-1zM26,2h1v1h-1zM24,3h2v1h-2zM23,4h1v1h-1zM22,5h1v1h-1zM22,6h5v1h-5zM28,0h5v1h-5zM32,1h1v1h-1zM31,2h1v1h-1zM30,3h1v1h-1zM29,4h1v1h-1zM29,5h1v1h-1zM29,6h1v1h-1z"/>
+  </defs>
+
+  <style>
+    @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+    @keyframes steamUp { 0% { transform: translateY(0px); opacity: 0.85; } 100% { transform: translateY(-14px); opacity: 0; } }
+    @keyframes codeScroll { 0% { transform: translateY(0px); } 100% { transform: translateY(-24px); } }
+    @keyframes blinkPx { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes ledPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes floatDia { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+    .star-1 { animation: twinkle 2.4s ease-in-out infinite; }
+    .star-2 { animation: twinkle 3.1s ease-in-out 0.8s infinite; }
+    .star-3 { animation: twinkle 2.7s ease-in-out 1.4s infinite; }
+    .steam-1 { animation: steamUp 2.2s steps(5) infinite; }
+    .steam-2 { animation: steamUp 2.2s steps(5) 1.1s infinite; }
+    .code-roll { animation: codeScroll 5s steps(6) infinite; }
+    .cur-blink { animation: blinkPx 1s step-end infinite; }
+    .led-glow { animation: ledPulse 1.8s ease-in-out infinite; }
+    .dia-bob { animation: floatDia 3s ease-in-out infinite; }
+  </style>
+
+  <!-- Room Wall & Floor -->
+  <rect x="0" y="0" width="840" height="248" fill="#091326"/>
+  <!-- Subtle brick/block wall pattern -->
+  <g stroke="#0e1e3b" stroke-width="2">
+    <path d="M0 32 H840 M0 64 H840 M0 96 H840 M0 128 H840 M0 160 H840 M0 192 H840 M0 224 H840"/>
+  </g>
+  <!-- Wall baseboard -->
+  <rect x="0" y="240" width="840" height="8" fill="#13294d"/>
+  <!-- Pixel Floor -->
+  <rect x="0" y="248" width="840" height="72" fill="#060d1b"/>
+  <g stroke="#0d1e3d" stroke-width="2">
+    <path d="M0 264 H840 M40 248 V276 M120 248 V276 M200 248 V276 M280 248 V276 M360 248 V276 M440 248 V276 M520 248 V276 M600 248 V276 M680 248 V276 M760 248 V276"/>
+  </g>
+
+  <!-- Hanging Blue Pixel Fairy Lights along top wall -->
+  <rect x="0" y="12" width="840" height="2" fill="#1e3a8a"/>
+  <g>
+    <rect x="40" y="14" width="4" height="6" fill="#38bdf8" class="star-1"/>
+    <rect x="120" y="14" width="4" height="6" fill="#60a5fa" class="star-2"/>
+    <rect x="200" y="14" width="4" height="6" fill="#38bdf8" class="star-3"/>
+    <rect x="280" y="14" width="4" height="6" fill="#7dd3fc" class="star-1"/>
+    <rect x="360" y="14" width="4" height="6" fill="#38bdf8" class="star-2"/>
+    <rect x="440" y="14" width="4" height="6" fill="#60a5fa" class="star-3"/>
+    <rect x="520" y="14" width="4" height="6" fill="#38bdf8" class="star-1"/>
+    <rect x="600" y="14" width="4" height="6" fill="#7dd3fc" class="star-2"/>
+    <rect x="680" y="14" width="4" height="6" fill="#38bdf8" class="star-3"/>
+    <rect x="760" y="14" width="4" height="6" fill="#60a5fa" class="star-1"/>
+  </g>
+
+  <!-- Pixel Window (Left) -->
+  <rect x="40" y="44" width="144" height="120" fill="#1e3a8a"/>
+  <rect x="48" y="52" width="128" height="104" fill="#030814"/>
+  <!-- Window panes -->
+  <rect x="110" y="52" width="4" height="104" fill="#1e3a8a"/>
+  <rect x="48" y="102" width="128" height="4" fill="#1e3a8a"/>
+  <!-- Night sky stars & pixel moon -->
+  <rect x="64" y="64" width="4" height="4" fill="#bae6fd" class="star-1"/>
+  <rect x="92" y="80" width="4" height="4" fill="#38bdf8" class="star-2"/>
+  <rect x="148" y="120" width="4" height="4" fill="#7dd3fc" class="star-3"/>
+  <rect x="72" y="132" width="4" height="4" fill="#60a5fa" class="star-1"/>
+  <rect x="132" y="64" width="16" height="16" fill="#7dd3fc"/>
+  <rect x="136" y="64" width="12" height="12" fill="#030814"/>
+  <!-- Window sill -->
+  <rect x="34" y="164" width="156" height="8" fill="#2563eb"/>
+  <!-- Small pixel plant on window sill -->
+  <rect x="62" y="152" width="16" height="12" fill="#1e40af"/>
+  <rect x="66" y="140" width="8" height="12" fill="#38bdf8"/>
+  <rect x="62" y="144" width="4" height="4" fill="#7dd3fc"/>
+  <rect x="74" y="144" width="4" height="4" fill="#7dd3fc"/>
+
+  <!-- Framed Pixel Diamond Poster (Center-Left Wall) -->
+  <rect x="220" y="44" width="68" height="68" fill="#1e3a8a"/>
+  <rect x="226" y="50" width="56" height="56" fill="#061226"/>
+  <g class="dia-bob" transform="translate(234, 58) scale(3)">
+    <rect x="4" y="1" width="6" height="1" fill="#0c4a6e"/><rect x="2" y="2" width="2" height="1" fill="#0c4a6e"/><rect x="10" y="2" width="2" height="1" fill="#0c4a6e"/><rect x="1" y="3" width="1" height="2" fill="#0c4a6e"/><rect x="12" y="3" width="1" height="2" fill="#0c4a6e"/><rect x="0" y="5" width="1" height="4" fill="#0c4a6e"/><rect x="13" y="5" width="1" height="4" fill="#0c4a6e"/><rect x="1" y="9" width="1" height="2" fill="#0c4a6e"/><rect x="12" y="9" width="1" height="2" fill="#0c4a6e"/><rect x="2" y="11" width="2" height="1" fill="#0c4a6e"/><rect x="10" y="11" width="2" height="1" fill="#0c4a6e"/><rect x="4" y="12" width="6" height="1" fill="#0c4a6e"/>
+    <rect x="4" y="2" width="6" height="10" fill="#0284c7"/><rect x="2" y="3" width="10" height="8" fill="#0ea5e9"/><rect x="1" y="5" width="12" height="4" fill="#38bdf8"/>
+    <rect x="3" y="3" width="3" height="2" fill="#e0f2fe"/><rect x="5" y="5" width="4" height="4" fill="#7dd3fc"/>
+  </g>
+
+  <!-- Pixel Desk -->
+  <rect x="212" y="196" width="352" height="12" fill="#1e3a8a"/>
+  <rect x="212" y="196" width="352" height="4" fill="#3b82f6"/>
+  <!-- Desk legs -->
+  <rect x="224" y="208" width="12" height="48" fill="#13294d"/>
+  <rect x="540" y="208" width="12" height="48" fill="#13294d"/>
+
+  <!-- Coffee Mug + Animated Steam -->
+  <rect x="232" y="180" width="16" height="16" fill="#38bdf8"/>
+  <rect x="248" y="184" width="4" height="8" fill="#0284c7"/>
+  <rect x="236" y="168" width="4" height="4" fill="#bae6fd" class="steam-1"/>
+  <rect x="242" y="164" width="4" height="4" fill="#7dd3fc" class="steam-2"/>
+
+  <!-- Main Monitor -->
+  <rect x="268" y="100" width="160" height="84" fill="#1e3a8a"/>
+  <rect x="274" y="106" width="148" height="72" fill="#030c1a"/>
+  <!-- Monitor Stand -->
+  <rect x="340" y="184" width="16" height="12" fill="#172e54"/>
+  <rect x="328" y="192" width="40" height="4" fill="#2563eb"/>
+  <!-- Animated Typing Code on Monitor -->
+  <g clip-path="url(#monitor-clip)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="8.5" font-weight="600">
+    <text x="282" y="118" fill="#38bdf8" clip-path="url(#type-l1)">$ ./hosti --scan</text>
+    <text x="282" y="129" fill="#93c5fd" clip-path="url(#type-l2)">[+] testing headers</text>
+    <text x="282" y="140" fill="#60a5fa" clip-path="url(#type-l3)">&gt; X-Host: 200 OK</text>
+    <text x="282" y="151" fill="#7dd3fc" clip-path="url(#type-l4)">[!] misconfig found</text>
+    <text x="282" y="162" fill="#38bdf8" clip-path="url(#type-l5)">$ _</text>
+  </g>
+  <rect x="294" y="155" width="5" height="8" fill="#38bdf8" class="cur-blink"/>
+
+  <!-- Secondary Side Monitor (Radar / Security Graph) -->
+  <rect x="436" y="120" width="68" height="64" fill="#1e3a8a"/>
+  <rect x="442" y="126" width="56" height="52" fill="#030c1a"/>
+  <rect x="464" y="184" width="12" height="12" fill="#172e54"/>
+  <!-- Mini Bar Chart in Blue -->
+  <rect x="450" y="158" width="8" height="14" fill="#2563eb"/>
+  <rect x="462" y="146" width="8" height="26" fill="#38bdf8"/>
+  <rect x="474" y="152" width="8" height="20" fill="#60a5fa"/>
+  <rect x="486" y="138" width="8" height="34" fill="#7dd3fc" class="led-glow"/>
+
+  <!-- Keyboard & Mouse -->
+  <rect x="308" y="192" width="68" height="4" fill="#38bdf8"/>
+  <rect x="392" y="192" width="16" height="4" fill="#60a5fa"/>
+
+  <!-- Glowing Blue PC Tower on Desk -->
+  <rect x="512" y="136" width="40" height="60" fill="#0f2342"/>
+  <rect x="516" y="140" width="32" height="52" fill="#071224"/>
+  <rect x="520" y="146" width="4" height="40" fill="#38bdf8" class="led-glow"/>
+  <rect x="530" y="152" width="12" height="12" fill="#1e3a8a"/>
+  <rect x="534" y="156" width="4" height="4" fill="#7dd3fc" class="led-glow"/>
+
+  <!-- Bookshelf (Right) -->
+  <rect x="600" y="48" width="196" height="200" fill="#13294d"/>
+  <rect x="608" y="56" width="180" height="48" fill="#081326"/>
+  <rect x="608" y="112" width="180" height="48" fill="#081326"/>
+  <rect x="608" y="168" width="180" height="48" fill="#081326"/>
+  <!-- Books Row 1 (Languages) -->
+  <rect x="616" y="68" width="12" height="36" fill="#38bdf8"/>
+  <rect x="630" y="64" width="14" height="40" fill="#2563eb"/>
+  <rect x="646" y="72" width="12" height="32" fill="#60a5fa"/>
+  <rect x="660" y="66" width="16" height="38" fill="#0284c7"/>
+  <rect x="678" y="70" width="12" height="34" fill="#7dd3fc"/>
+  <!-- Blue Potion Bottle on Row 1 -->
+  <rect x="748" y="84" width="16" height="20" fill="#0284c7"/>
+  <rect x="752" y="78" width="8" height="6" fill="#bae6fd"/>
+  <rect x="752" y="88" width="8" height="12" fill="#38bdf8" class="led-glow"/>
+  <!-- Books Row 2 -->
+  <rect x="620" y="124" width="14" height="36" fill="#1d4ed8"/>
+  <rect x="636" y="128" width="12" height="32" fill="#38bdf8"/>
+  <rect x="650" y="122" width="16" height="38" fill="#0369a1"/>
+  <rect x="716" y="126" width="14" height="34" fill="#60a5fa"/>
+  <rect x="732" y="120" width="16" height="40" fill="#2563eb"/>
+  <rect x="750" y="128" width="12" height="32" fill="#7dd3fc"/>
+  <!-- Books Row 3 -->
+  <rect x="616" y="180" width="16" height="36" fill="#0284c7"/>
+  <rect x="634" y="184" width="12" height="32" fill="#38bdf8"/>
+  <rect x="648" y="178" width="14" height="38" fill="#1d4ed8"/>
+
+  <!-- Bottom Minecraft HUD Bar -->
+  <rect x="0" y="268" width="840" height="52" fill="#040914"/>
+  <rect x="0" y="268" width="840" height="4" fill="#1e3a8a"/>
+
+  <!-- True Pixel Font Nameplate -->
+  <use href="#px-name" transform="translate(26, 282) scale(3)" fill="#0284c7"/>
+  <use href="#px-name" transform="translate(24, 280) scale(3)" fill="#e0f2fe"/>
+
+  <!-- LVL 27 + XP Bar on right of HUD -->
+  <use href="#px-lvl" transform="translate(520, 285) scale(2)" fill="#38bdf8"/>
+  <rect x="596" y="286" width="216" height="12" fill="#081326" stroke="#1e3a8a" stroke-width="2"/>
+  <rect x="598" y="288" width="168" height="8" fill="#38bdf8"/>
+  <g stroke="#081326" stroke-width="2">
+    <line x1="634" y1="286" x2="634" y2="298"/>
+    <line x1="670" y1="286" x2="670" y2="298"/>
+    <line x1="706" y1="286" x2="706" y2="298"/>
+    <line x1="742" y1="286" x2="742" y2="298"/>
+    <line x1="778" y1="286" x2="778" y2="298"/>
+  </g>
+</svg>

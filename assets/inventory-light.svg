@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 132" width="840" height="132" fill="none" shape-rendering="crispEdges">
+  <style>
+    @keyframes slotGlowL { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.4; } }
+    .glow-1l { animation: slotGlowL 2.6s ease-in-out infinite; }
+  </style>
+
+  <rect x="0" y="0" width="840" height="132" fill="#eff6ff"/>
+  <rect x="1" y="1" width="838" height="130" stroke="#93c5fd" stroke-width="2"/>
+
+  <!-- Slot 1: PYTHON -->
+  <g transform="translate(12, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="5" y="1" width="6" height="1" fill="#0284c7"/><rect x="4" y="2" width="8" height="3" fill="#0284c7"/><rect x="5" y="2" width="1" height="1" fill="#eff6ff"/><rect x="8" y="5" width="4" height="2" fill="#0284c7"/><rect x="2" y="5" width="6" height="3" fill="#0284c7"/><rect x="1" y="6" width="1" height="4" fill="#0284c7"/><rect x="2" y="8" width="3" height="2" fill="#0284c7"/>
+      <rect x="11" y="6" width="3" height="2" fill="#1d4ed8"/><rect x="14" y="6" width="1" height="4" fill="#1d4ed8"/><rect x="8" y="8" width="6" height="3" fill="#1d4ed8"/><rect x="4" y="9" width="4" height="2" fill="#1d4ed8"/><rect x="4" y="11" width="8" height="3" fill="#1d4ed8"/><rect x="5" y="14" width="6" height="1" fill="#1d4ed8"/><rect x="10" y="13" width="1" height="1" fill="#eff6ff"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">PYTHON</text>
+  </g>
+
+  <!-- Slot 2: PHP -->
+  <g transform="translate(103, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="3" y="4" width="10" height="8" fill="#1d4ed8"/><rect x="1" y="5" width="14" height="6" fill="#2563eb"/>
+      <rect x="2" y="6" width="1" height="5" fill="#ffffff"/><rect x="3" y="6" width="2" height="1" fill="#ffffff"/><rect x="4" y="7" width="1" height="1" fill="#ffffff"/><rect x="3" y="8" width="2" height="1" fill="#ffffff"/>
+      <rect x="6" y="5" width="1" height="5" fill="#ffffff"/><rect x="7" y="7" width="1" height="1" fill="#ffffff"/><rect x="8" y="6" width="1" height="4" fill="#ffffff"/>
+      <rect x="10" y="6" width="1" height="5" fill="#ffffff"/><rect x="11" y="6" width="2" height="1" fill="#ffffff"/><rect x="12" y="7" width="1" height="1" fill="#ffffff"/><rect x="11" y="8" width="2" height="1" fill="#ffffff"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">PHP</text>
+  </g>
+
+  <!-- Slot 3: LARAVEL -->
+  <g transform="translate(194, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="2" y="2" width="3" height="2" fill="#0284c7"/><rect x="2" y="4" width="2" height="7" fill="#0284c7"/><rect x="4" y="3" width="2" height="2" fill="#38bdf8"/><rect x="4" y="10" width="4" height="2" fill="#0284c7"/><rect x="8" y="8" width="2" height="3" fill="#38bdf8"/><rect x="10" y="4" width="3" height="2" fill="#0ea5e9"/><rect x="12" y="5" width="2" height="4" fill="#1d4ed8"/><rect x="8" y="12" width="4" height="2" fill="#1d4ed8"/><rect x="4" y="12" width="4" height="2" fill="#1e40af"/><rect x="10" y="9" width="2" height="3" fill="#0284c7"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">LARAVEL</text>
+  </g>
+
+  <!-- Slot 4: BASH -->
+  <g transform="translate(285, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="1" y="2" width="14" height="12" fill="#0f172a"/><rect x="3" y="5" width="2" height="1" fill="#38bdf8"/><rect x="4" y="6" width="2" height="1" fill="#38bdf8"/><rect x="5" y="7" width="2" height="1" fill="#7dd3fc"/><rect x="4" y="8" width="2" height="1" fill="#38bdf8"/><rect x="3" y="9" width="2" height="1" fill="#38bdf8"/><rect x="8" y="10" width="5" height="1" fill="#ffffff" class="glow-1l"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">BASH</text>
+  </g>
+
+  <!-- Slot 5: JAVA -->
+  <g transform="translate(376, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="6" y="1" width="1" height="2" fill="#0284c7"/><rect x="7" y="3" width="1" height="2" fill="#0284c7"/><rect x="9" y="2" width="1" height="2" fill="#38bdf8"/><rect x="3" y="6" width="8" height="6" fill="#1d4ed8"/><rect x="4" y="12" width="6" height="1" fill="#1e40af"/><rect x="11" y="7" width="2" height="1" fill="#2563eb"/><rect x="13" y="8" width="1" height="2" fill="#2563eb"/><rect x="11" y="10" width="2" height="1" fill="#2563eb"/><rect x="2" y="14" width="11" height="1" fill="#0284c7"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">JAVA</text>
+  </g>
+
+  <!-- Slot 6: GCP -->
+  <g transform="translate(467, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="5" y="3" width="6" height="2" fill="#0284c7"/><rect x="3" y="5" width="10" height="2" fill="#2563eb"/><rect x="1" y="7" width="14" height="4" fill="#1d4ed8"/><rect x="2" y="11" width="12" height="2" fill="#0284c7"/><rect x="5" y="6" width="6" height="4" fill="#eff6ff"/><rect x="6" y="7" width="4" height="2" fill="#38bdf8"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">GCP</text>
+  </g>
+
+  <!-- Slot 7: LINUX -->
+  <g transform="translate(558, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="5" y="1" width="6" height="2" fill="#0f172a"/><rect x="4" y="3" width="8" height="3" fill="#0f172a"/><rect x="5" y="3" width="2" height="2" fill="#ffffff"/><rect x="9" y="3" width="2" height="2" fill="#ffffff"/><rect x="6" y="5" width="4" height="1" fill="#0284c7"/><rect x="3" y="6" width="10" height="6" fill="#0f172a"/><rect x="5" y="6" width="6" height="6" fill="#ffffff"/><rect x="3" y="12" width="3" height="2" fill="#0284c7"/><rect x="10" y="12" width="3" height="2" fill="#0284c7"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">LINUX</text>
+  </g>
+
+  <!-- Slot 8: KALI -->
+  <g transform="translate(649, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="2" y="3" width="6" height="1" fill="#0284c7"/><rect x="4" y="4" width="7" height="2" fill="#0284c7"/><rect x="7" y="6" width="6" height="2" fill="#2563eb"/><rect x="5" y="8" width="5" height="2" fill="#0284c7"/><rect x="3" y="10" width="4" height="2" fill="#1d4ed8"/><rect x="10" y="8" width="4" height="1" fill="#38bdf8"/><rect x="12" y="9" width="2" height="2" fill="#0284c7"/><rect x="2" y="12" width="3" height="2" fill="#1e40af"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">KALI</text>
+  </g>
+
+  <!-- Slot 9: GIT -->
+  <g transform="translate(740, 12)">
+    <rect x="0" y="0" width="86" height="86" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <g transform="translate(19, 19) scale(3)">
+      <rect x="7" y="1" width="2" height="14" fill="#1d4ed8"/><rect x="5" y="2" width="6" height="12" fill="#1d4ed8"/><rect x="3" y="4" width="10" height="8" fill="#0284c7"/><rect x="1" y="6" width="14" height="4" fill="#0284c7"/>
+      <rect x="7" y="3" width="1" height="10" fill="#dbeafe"/><rect x="8" y="6" width="3" height="1" fill="#dbeafe"/><rect x="10" y="7" width="1" height="2" fill="#dbeafe"/>
+      <rect x="6" y="4" width="3" height="2" fill="#ffffff"/><rect x="6" y="10" width="3" height="2" fill="#ffffff"/><rect x="9" y="8" width="3" height="2" fill="#ffffff"/>
+    </g>
+    <text x="43" y="104" text-anchor="middle" fill="#1e40af" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700">GIT</text>
+  </g>
+</svg>

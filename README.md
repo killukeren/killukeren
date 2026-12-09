@@ -1,41 +1,65 @@
-## Hi, I'm K1llu 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-room-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-room-light.svg">
+  <img alt="Faiz Ahmad Habibi — K1llu Pixel Room" src="./assets/pixel-room-dark.svg" width="100%">
+</picture>
 
-<!--
-**killukeren/killukeren** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+```ts
+const killukeren: Developer = {
+  name:      "Faiz Ahmad Habibi",
+  role:      "Backend & Cyber Security Analyst",
+  affiliation: "ENSEC (Enggang Security)",
+  location:  "Indonesia",
+  currently: "working on tarsier-web",
+  stack:     ["PHP", "Python", "Laravel", "Bash", "Java", "GCP"],
+  mantra:    "Break things to understand them, build tools that last.",
+};
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=killukeren&show_icons=true&theme=radical)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg">
+  <img alt="GitHub Stats" src="./assets/stats-dark.svg" width="100%">
+</picture>
 
-## 🏆 GitHub Trophies
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=killukeren&theme=nord&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+### ◆ Crafted Work
 
-# Languages & Tools 👨‍💻 🛠:
-</br>
-
-<p align="center">
-
-<!-- For more icons please follow  https://github.com/MikeCodesDotNET/ColoredBadges -->
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/python.png" alt="python" width="120" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/java.png" alt="java"  width="100" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/ai.png" alt="AI" width="90" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/bash.png" alt="bash" width="100" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/datascience.png" alt="datascience" width="180" hight="50">
-</br>
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/google_cloud_platform.png" alt="google_cloud_platform" width="270" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/visualstudio_code.png" alt="visualstudio_code" width="240" hight="50">
-</br>
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/pc.png" alt="pc" width="100" hight="50">
+<p>
+  <a href="https://github.com/killukeren/Hosti">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=killukeren&repo=Hosti&bg_color=071426&title_color=38bdf8&icon_color=60a5fa&text_color=dbeafe&border_color=1e3a8a&border_radius=0" width="49%" alt="Hosti" />
+  </a>
+  <a href="https://github.com/killukeren/tarsier-sso">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=killukeren&repo=tarsier-sso&bg_color=071426&title_color=38bdf8&icon_color=60a5fa&text_color=dbeafe&border_color=1e3a8a&border_radius=0" width="49%" alt="tarsier-sso" />
+  </a>
+  <br/>
+  <a href="https://github.com/killukeren/tarsier-client-laravel">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=killukeren&repo=tarsier-client-laravel&bg_color=071426&title_color=38bdf8&icon_color=60a5fa&text_color=dbeafe&border_color=1e3a8a&border_radius=0" width="49%" alt="tarsier-client-laravel" />
+  </a>
 </p>
-</br>
-</br>
+
+### ◆ Inventory
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/inventory-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/inventory-light.svg">
+  <img alt="Inventory — Tech Stack" src="./assets/inventory-dark.svg" width="100%">
+</picture>
+
+### ◆ Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
+  <img alt="GitHub Activity" src="./assets/activity-dark.svg" width="100%">
+</picture>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### ◆ Server / Contact
+
+- GitHub: [@killukeren](https://github.com/killukeren)
+- LinkedIn / X / Email: *(tambahkan link aktif atau hapus baris ini)*
