@@ -28,30 +28,32 @@ const killukeren: Developer = {
 
 ### ◆ Crafted Work
 
+<!-- PINNED_START -->
 <p>
   <a href="https://github.com/killukeren/Hosti">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-hosti-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-hosti-light.svg">
-      <img src="./assets/repo-hosti-dark.svg" width="49%" alt="Hosti" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pin-1-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pin-1-light.svg">
+      <img src="./assets/pin-1-dark.svg" width="49%" alt="Hosti" />
     </picture>
   </a>
   <a href="https://github.com/killukeren/tarsier-sso">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-tarsier-sso-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-tarsier-sso-light.svg">
-      <img src="./assets/repo-tarsier-sso-dark.svg" width="49%" alt="tarsier-sso" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pin-2-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pin-2-light.svg">
+      <img src="./assets/pin-2-dark.svg" width="49%" alt="tarsier-sso" />
     </picture>
   </a>
   <br/>
   <a href="https://github.com/killukeren/tarsier-client-laravel">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-tarsier-client-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/repo-tarsier-client-light.svg">
-      <img src="./assets/repo-tarsier-client-dark.svg" width="49%" alt="tarsier-client-laravel" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pin-3-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pin-3-light.svg">
+      <img src="./assets/pin-3-dark.svg" width="49%" alt="tarsier-client-laravel" />
     </picture>
   </a>
 </p>
+<!-- PINNED_END -->
 
 ### ◆ Inventory
 
