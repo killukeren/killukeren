@@ -52,6 +52,13 @@ const killukeren: Developer = {
       <img src="./assets/pin-3-dark.svg" width="49%" alt="tarsier-client-laravel" />
     </picture>
   </a>
+  <a href="https://github.com/killukeren/GhostTrack-V2">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/pin-4-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/pin-4-light.svg">
+      <img src="./assets/pin-4-dark.svg" width="49%" alt="GhostTrack-V2" />
+    </picture>
+  </a>
 </p>
 <!-- PINNED_END -->
 
