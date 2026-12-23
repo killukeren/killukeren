@@ -6,11 +6,11 @@
     <line x1="420" y1="14" x2="420" y2="70"/>
     <line x1="630" y1="14" x2="630" y2="70"/>
   </g>
-  <text x="28" y="42" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="800">36</text>
+  <text x="28" y="42" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="800">37</text>
   <text x="28" y="64" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">COMMITS</text>
   <text x="238" y="42" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="800">0</text>
   <text x="238" y="64" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">PULL REQS</text>
-  <text x="448" y="42" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="800">16</text>
+  <text x="448" y="42" fill="#e0f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="800">17</text>
   <text x="448" y="64" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">STARS</text>
   <text x="658" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="24" font-weight="800">4D</text>
   <text x="658" y="64" fill="#60a5fa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1">BEST STREAK</text>
